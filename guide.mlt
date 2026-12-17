@@ -1,0 +1,7 @@
+<mlt LC_NUMERIC="C" producer="tractor0"><profile width="1920" height="1080" progressive="1" sample_aspect_num="1" sample_aspect_den="1" display_aspect_num="16" display_aspect_den="9" frame_rate_num="30" frame_rate_den="1" colorspace="709"/>
+<producer id="p1" in="0" out="149"><property name="resource">card1.png</property><property name="length">150</property><property name="mlt_service">pixbuf</property></producer>
+<producer id="p2" in="0" out="149"><property name="resource">card2.png</property><property name="length">150</property><property name="mlt_service">pixbuf</property></producer>
+<producer id="p3" in="0" out="149"><property name="resource">card3.png</property><property name="length">150</property><property name="mlt_service">pixbuf</property></producer>
+<producer id="p4" in="0" out="149"><property name="resource">card4.png</property><property name="length">150</property><property name="mlt_service">pixbuf</property></producer>
+<playlist id="playlist0"><property name="shotcut:video">1</property><entry producer="p1" in="0" out="149"/><entry producer="p2" in="0" out="149"/><entry producer="p3" in="0" out="149"/><entry producer="p4" in="0" out="149"/></playlist>
+<tractor id="tractor0" in="0" out="599"><property name="shotcut">1</property><track producer="playlist0"/></tractor></mlt>
